@@ -13,7 +13,7 @@ class NotionConfigStore(context: Context) {
         databaseId = preferences.getString(KEY_DATABASE_ID, "").orEmpty(),
         dailyNoteDatabaseId = preferences.getString(
             KEY_DAILY_NOTE_DATABASE_ID,
-            NotionConfig.DEFAULT_DAILY_NOTE_DATA_SOURCE_ID
+            ""
         ).orEmpty()
     )
 
